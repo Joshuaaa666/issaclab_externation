@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.so
+
+# Packaging
+*.egg-info/
+build/
+dist/
+
+# Training outputs
+logs/
+outputs/
+logs
+
+# IDE
+.vscode/.python.env
